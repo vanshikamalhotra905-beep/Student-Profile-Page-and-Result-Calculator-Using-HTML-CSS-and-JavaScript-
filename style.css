@@ -1,0 +1,52 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    font-size: 16px;
+    text-align: center;
+}
+
+img {
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: lightgreen;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+}
